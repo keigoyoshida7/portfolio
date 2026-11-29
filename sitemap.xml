@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://keigoyoshida.jp/</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <image:image>
       <image:loc>https://keigoyoshida.jp/images/works/room46.webp</image:loc>
     </image:image>
@@ -650,7 +650,7 @@
   </url>
   <url>
     <loc>https://keigoyoshida.jp/works.html</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <image:image>
       <image:loc>https://keigoyoshida.jp/images/vail-keigo-yoshida-2.jpeg</image:loc>
     </image:image>
@@ -681,5 +681,10 @@
     <image:image>
       <image:loc>https://keigoyoshida.jp/images/pooling-planets-ccbt-camp9-2026.png</image:loc>
     </image:image>
+  </url>
+  <url>
+    <loc>https://keigoyoshida.jp/room47.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <image:image><image:loc>https://keigoyoshida.jp/de-symmetrical-core-poster.jpg</image:loc><image:caption>De-symmetrical Core — Asama volcanic stone, transparent acrylic, light and shadow at FIL, Tokyo</image:caption></image:image>
   </url>
 </urlset>
