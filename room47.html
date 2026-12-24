@@ -41,7 +41,7 @@
         "@id": "https://keigoyoshida.jp/#person"
       },
       "datePublished": "2026-11-29",
-      "dateModified": "2026-12-23",
+      "dateModified": "2026-12-24",
       "inLanguage": [
         "en",
         "ja"
@@ -52,9 +52,14 @@
       "mainEntity": {
         "@id": "https://keigoyoshida.jp/room47.html#exhibition"
       },
-      "video": {
-        "@id": "https://keigoyoshida.jp/room47.html#video"
-      }
+      "video": [
+        {
+          "@id": "https://keigoyoshida.jp/room47.html#video"
+        },
+        {
+          "@id": "https://keigoyoshida.jp/room47.html#liberated-video"
+        }
+      ]
     },
     {
       "@type": "VisualArtwork",
@@ -139,8 +144,34 @@
         "@id": "https://keigoyoshida.jp/#person"
       },
       "image": "https://keigoyoshida.jp/images/liberated-frequencies-dot-area-01.jpg",
-      "subjectOf": {
-        "@id": "https://keigoyoshida.jp/room47.html#exhibition"
+      "subjectOf": [
+        {
+          "@id": "https://keigoyoshida.jp/room47.html#exhibition"
+        },
+        {
+          "@id": "https://keigoyoshida.jp/room47.html#liberated-video"
+        }
+      ]
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://keigoyoshida.jp/room47.html#liberated-video",
+      "name": "liberated frequencies — Installation archive at Dot Area, FIL",
+      "description": "Archive from Dot Area at FIL, Tokyo, November 20–23, 2026.",
+      "thumbnailUrl": [
+        "https://keigoyoshida.jp/images/liberated-frequencies-dot-area-01.jpg"
+      ],
+      "contentUrl": "https://keigoyoshida.jp/liberated-frequencies-dot-area.mp4",
+      "uploadDate": "2026-12-24",
+      "duration": "PT24S",
+      "encodingFormat": "video/mp4",
+      "width": 1920,
+      "height": 1080,
+      "creator": {
+        "@id": "https://keigoyoshida.jp/#person"
+      },
+      "about": {
+        "@id": "https://keigoyoshida.jp/room47.html#liberated-frequencies"
       }
     }
   ]
@@ -153,6 +184,7 @@
 <link rel="icon" type="image/png" href="images/keigo-yoshida-portfolio-2.PNG">
 <style>
 .core-video video { display: block; width: 100%; height: auto; aspect-ratio: 1888 / 1080; background: #000; }
+.core-video.liberated-video video { aspect-ratio: 16 / 9; }
 .ta1 td.core-copy { word-break: normal; overflow-wrap: anywhere; }
 .core-japanese { margin-top: 2rem; }
 .ta1, .ta1 tr { border: 0; }
@@ -220,6 +252,13 @@
 <p class="c"><img src="images/liberated-frequencies-dot-area-01.jpg" alt="liberated frequencies — projected EEG visualisation, display and headset at Dot Area, FIL" width="3840" height="2160" decoding="async" loading="lazy"></p>
 <p class="c"><img src="images/liberated-frequencies-dot-area-02.jpg" alt="liberated frequencies — detail of the EEG headset and display in the installation at FIL" width="3840" height="2160" decoding="async" loading="lazy"></p>
 </div>
+
+<figure class="core-video liberated-video" id="liberated-video">
+<video controls playsinline preload="metadata" poster="images/liberated-frequencies-dot-area-01.jpg" width="1920" height="1080" aria-label="liberated frequencies — Installation archive at Dot Area, FIL with sound">
+<source src="liberated-frequencies-dot-area.mp4" type="video/mp4">
+<p><a href="liberated-frequencies-dot-area.mp4">Watch the installation archive</a></p>
+</video>
+</figure>
 
 <table class="ta1">
 <tr><td class="core-copy">
